@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta | Nexora</title>
+</head>
+
+<body>
+
+    <header class="cabecera">
+
+        <a href="nexora.html" class="marca">
+            <img src="img/logo.PNG" alt="Logo de Nexora" class="logo">
+        </a>
+
+        <a href="nexora.html" class="btn_volver">Volver</a>
+
+    </header>
+
+    <main class="cuerpo">
+
+        <!-- Imagen principal -->
+        <img src="img/inicio_session.png"
+             alt="Estudiante aprendiendo con un ordenador"
+             class="img_niño">
+
+        <!-- Formulario de registro -->
+        <section class="formulario">
+
+            <a href="login.html" class="enlace_login">Inicia sesión</a>
+
+            <form action="/datos" method="post">
+
+                <h1>Crea una cuenta</h1>
+                <p>Únete a Nexora y empieza a aprender</p>
+
+                <div class="campos">
+
+                    <label for="nombre">
+                        <img src="img/User.png" alt="">
+                        <input
+                            type="text"
+                            name="nombre"
+                            id="nombre"
+                            placeholder="Nombre completo"
+                            autocomplete="name"
+                            required>
+                    </label>
+
+                    <label for="email">
+                        <img src="img/Mail.png" alt="">
+                        <input
+                            type="email"
+                            name="email"
+                            id="email"
+                            placeholder="Correo electrónico"
+                            autocomplete="email"
+                            required>
+                    </label>
+
+                    <label for="contrasena">
+                        <img src="img/Lock.png" alt="">
+                        <input
+                            type="password"
+                            name="contrasena"
+                            id="contrasena"
+                            placeholder="Contraseña"
+                            autocomplete="new-password"
+                            required>
+                    </label>
+
+                </div>
+
+                <button type="submit" class="btn_registro">
+                    Registrarse
+                </button>
+
+                <!-- Separador -->
+                <div class="separador">
+                    <hr>
+                    <span>o</span>
+                    <hr>
+                </div>
+
+                <!-- Registro con otras plataformas -->
+                <div class="registro_social">
+
+                    <button type="button" class="btn_google">
+                        <img src="img/Ellipse 5.png" alt="Google">
+                        Continúa con Google
+                    </button>
+
+                    <button type="button" class="btn_apple">
+                        <img src="img/Ellipse 6.png" alt="Apple">
+                        Continúa con Apple
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
