@@ -1,11 +1,81 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexora</title>
+    <title>Nexora | Inicio</title>
 </head>
+
 <body>
+
+    <header class="cabecera">
+
+        <!-- Logo -->
+        <a href="index.html" class="marca">
+            <img src="img/logo.PNG" alt="Logo de Nexora" class="logo">
+        </a>
+
+        <!-- Menú de navegación -->
+        <nav class="navegacion">
+            <a href="nexora.html" class="activo">Inicio</a>
+            <a href="contenido.html">Categorías</a>
+            <a href="aprendizaje.html">Mi aprendizaje</a>
+        </nav>
+
+        <!-- Acceso y registro -->
+        <div class="acceso">
+            <a href="sesion.html" class="btn_login">Inicia sesión</a>
+            <a href="sesion.html" class="btn_registro">Registrarte</a>
+        </div>
+
+    </header>
     
+    <main>
+
+        <!-- SECCIÓN PRINCIPAL -->
+        <section class="portada">
+
+            <h1>Empieza a aprender</h1>
+
+            <!-- Buscador -->
+            <form action="explorar.html" method="get" class="buscador">
+
+                <label for="buscar" class="sr-only">
+                    Buscar cursos y recursos
+                </label>
+
+                <input type="search" name="buscar" id="buscar" placeholder="Buscar cursos, apuntes, ejercicios...">
+
+                <button type="submit">Buscar</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- SECCIÓN DE ESTADÍSTICAS -->
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <h2>10,400+</h2>
+                <p>Cursos y recursos</p>
+            </div>
+
+            <div class="estadistica">
+                <h2>520+</h2>
+                <p>Profesores expertos</p>
+            </div>
+
+            <div class="estadistica">
+                <h2>148,000+</h2>
+                <p>Estudiantes activos</p>
+            </div>
+
+        </section>
+
+    </main>
+
 </body>
+
 </html>

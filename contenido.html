@@ -1,11 +1,406 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contenido</title>
+    <title>Nexora | Explorar contenido</title>
 </head>
+
 <body>
-    
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="cabecera">
+
+        <!-- Logo -->
+        <a href="nexora.html" class="marca">
+            <img src="img/logo.PNG" alt="Logo de Nexora" class="logo">
+        </a>
+
+        <!-- Menú de navegación -->
+        <nav class="navegacion">
+            <a href="nexora.html" >Inicio</a>
+            <a href="contenido.html" class="activo">Categorías</a>
+            <a href="aprendizaje.html">Mi aprendizaje</a>
+        </nav>
+
+        <!-- Acceso y registro -->
+        <div class="acceso">
+            <a href="sesion.html" class="btn_login">Inicia sesión</a>
+            <a href="sesion.html" class="btn_registro">Registrarte</a>
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- TÍTULO Y BUSCADOR -->
+        <section class="encabezado_explorar">
+
+            <h1>Explorar contenido</h1>
+
+            <form action="explorar.html" method="get" class="buscador_explorar">
+
+                <label for="buscar" class="sr-only">
+                    Buscar contenido
+                </label>
+
+                <input type="search" name="buscar" id="buscar" placeholder="Buscar por tema, autor, categoría...">
+            </form>
+
+        </section>
+
+
+        <!-- ZONA DE FILTROS Y RESULTADOS -->
+        <section class="contenido_explorar">
+            <!-- PANEL DE FILTROS -->
+            <aside class="filtros">
+
+                <h2>Filtros</h2>
+
+                <form action="explorar.html" method="get">
+
+                    <!-- Tipo de contenido -->
+                    <fieldset>
+                        <legend>Tipo de contenido</legend>
+
+                        <label>
+                            <input type="checkbox" name="tipo" value="cursos">
+                            Cursos
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="tipo" value="pdf">
+                            PDF / Apuntes
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="tipo" value="ejercicios">
+                            Ejercicios
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="tipo" value="videos">
+                            Vídeos
+                        </label>
+
+                    </fieldset>
+
+
+                    <!-- Categorías -->
+                    <fieldset>
+                        <legend>Categorías</legend>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="programacion">
+                            Programación
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="matematicas">
+                            Matemáticas
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="ciencias">
+                            Ciencias
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="idiomas">
+                            Idiomas
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="historia">
+                            Historia
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="diseno">
+                            Diseño
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="categoria" value="fisica">
+                            Física
+                        </label>
+
+                    </fieldset>
+
+
+                    <!-- Nivel -->
+                    <fieldset>
+                        <legend>Nivel</legend>
+
+                        <label>
+                            <input type="checkbox" name="nivel" value="principiante">
+                            Principiante
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="nivel" value="intermedio">
+                            Intermedio
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="nivel" value="avanzado">
+                            Avanzado
+                        </label>
+
+                    </fieldset>
+
+
+                    <!-- Idioma -->
+                    <fieldset>
+                        <legend>Idioma</legend>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="espanol">
+                            Español
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="ingles">
+                            Inglés
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="frances">
+                            Francés
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="aleman">
+                            Alemán
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="portugues">
+                            Portugués
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="ruso">
+                            Ruso
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="idioma" value="italiano">
+                            Italiano
+                        </label>
+
+                    </fieldset>
+
+
+                    <!-- Duración -->
+                    <fieldset>
+                        <legend>Duración</legend>
+
+                        <label>
+                            <input type="checkbox" name="duracion" value="menos5">
+                            Menos de 5h
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="duracion" value="5a20">
+                            5h - 20h
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="duracion" value="mas20">
+                            Más de 20h
+                        </label>
+
+                    </fieldset>
+
+                    <button type="submit">Aplicar filtros</button>
+
+                </form>
+
+            </aside>
+
+
+            <!-- RESULTADOS -->
+            <section class="resultados">
+
+                <!-- Ordenar resultados -->
+                <div class="ordenar">
+
+                    <label for="orden">Ordenar por:</label>
+
+                    <select name="orden" id="orden">
+                        <option value="relevantes">Más relevantes</option>
+                        <option value="valorados">Mejor valorados</option>
+                        <option value="recientes">Más recientes</option>
+                    </select>
+
+                </div>
+
+
+                <!-- TARJETAS DE CURSOS -->
+                <div class="lista_cursos">
+
+
+                    <!-- CURSO 1 -->
+                    <article class="tarjeta_curso">
+
+                        <a href="curso.html" class="enlace_curso">
+                            <img src="img/python.png"
+                                 alt="Curso de Python para principiantes">
+                        </a>
+
+                        <div class="informacion_curso">
+
+                            <h3>Python para Principiantes</h3>
+
+                            <p class="autor">Profesor: Carlos Mendoza</p>
+
+                            <p class="valoracion">⭐ 4.8 (1240 valoraciones)</p>
+
+                            <a href="curso.html" class="btn_curso">
+                                Ver Curso
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CURSO 2 -->
+                    <article class="tarjeta_curso">
+
+                        <a href="curso.html" class="enlace_curso">
+                            <img src="img/java.png"
+                                 alt="Curso de Java">
+                        </a>
+
+                        <div class="informacion_curso">
+
+                            <h3>Java para Todos</h3>
+
+                            <p class="autor">Profesor: Marcos Sampson</p>
+
+                            <p class="valoracion">⭐ 4.9 (8040 valoraciones)</p>
+
+                            <a href="curso.html" class="btn_curso">
+                                Ver Curso
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CURSO 3 -->
+                    <article class="tarjeta_curso">
+
+                        <a href="curso.html" class="enlace_curso">
+                            <img src="img/html.png"
+                                 alt="Curso de HTML y CSS">
+                        </a>
+
+                        <div class="informacion_curso">
+
+                            <h3>HTML y CSS desde cero</h3>
+
+                            <p class="autor">Profesor: Margaret Manson</p>
+
+                            <p class="valoracion">⭐ 4.7 (1284 valoraciones)</p>
+
+                            <a href="curso.html" class="btn_curso">
+                                Ver Curso
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CURSO 4 -->
+                    <article class="tarjeta_curso">
+
+                        <a href="curso.html" class="enlace_curso">
+                            <img src="img/js.png"
+                                 alt="Curso de JavaScript">
+                        </a>
+
+                        <div class="informacion_curso">
+
+                            <h3>Todos los niveles de JavaScript</h3>
+
+                            <p class="autor">Profesor: Glen Rhee</p>
+
+                            <p class="valoracion">⭐ 4.6 (8080 valoraciones)</p>
+
+                            <a href="curso.html" class="btn_curso">
+                                Ver Curso
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CURSO 5 -->
+                    <article class="tarjeta_curso">
+
+                        <a href="curso.html" class="enlace_curso">
+                            <img src="img/php.png"
+                                 alt="Curso de PHP">
+                        </a>
+
+                        <div class="informacion_curso">
+
+                            <h3>Las bases de PHP</h3>
+
+                            <p class="autor">Profesor: Migel Diaz</p>
+
+                            <p class="valoracion">⭐ 4.8 (1026 valoraciones)</p>
+
+                            <a href="curso.html" class="btn_curso">
+                                Ver Curso
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CURSO 6 -->
+                    <article class="tarjeta_curso">
+
+                        <a href="curso.html" class="enlace_curso">
+                            <img src="img/c.png"
+                                 alt="Curso de C Sharp y Unity">
+                        </a>
+
+                        <div class="informacion_curso">
+
+                            <h3>Todo lo que tienes que saber sobre C#</h3>
+
+                            <p class="autor">Profesor: Antonio Reyes</p>
+
+                            <p class="valoracion">⭐ 4.7 (2001 valoraciones)</p>
+
+                            <a href="curso.html" class="btn_curso">
+                                Ver Curso
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
 </body>
 </html>
